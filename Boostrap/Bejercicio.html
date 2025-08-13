@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grid Bootstrap — 4 columnas uniformes</title>
+  <!-- 1) Paleta y sistema: enlazamos Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+  <!-- Cabecera opcional -->
+  <header class="py-3 border-bottom bg-white">
+    <div class="container d-flex align-items-center gap-3">
+      <img src="foto.webp" alt="imagotipo" width="48" height="48" class="rounded-circle" />
+      <h1 class="h4 m-0">Lorem, ipsum dolor sit.</h1>
+    </div>
+  </header>
+
+  <!-- 2) Lienzo: container centra el contenido y limita el ancho -->
+  <main class="container my-5">
+    <!-- 3) Retícula: fila con separación (g-4) -->
+    <div class="row g-4">
+      <!-- 4) Módulos: 4 columnas uniformes en md≥ (12/4 = 3) y apiladas en xs -->
+      <div class="col-12 col-md-3">
+        <div class="p-3 bg-dark text-white rounded-3 border border-2 h-100">
+          <img src="https://via.placeholder.com/600x400?text=Imagen+1" alt="imagen de ejemplo 1" class="img-fluid rounded mb-3" />
+          <h3 class="h5">Lorem, ipsum dolor sit.</h3>
+          <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic aut nesciunt doloribus ipsam recusandae, vero soluta perferendis harum debitis eius expedita laudantium.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <div class="p-3 bg-white text-dark rounded-3 border border-2 h-100">
+          <img src="https://via.placeholder.com/600x400?text=Imagen+2" alt="imagen de ejemplo 2" class="img-fluid rounded mb-3" />
+          <h3 class="h5">Lorem, ipsum dolor sit.</h3>
+          <p class="mb-0">Nam officia, non distinctio nihil nobis eveniet vitae eius. Assumenda vitae magni laborum voluptatem dignissimos quaerat libero excepturi laudantium.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <div class="p-3 bg-primary text-white rounded-3 border border-2 h-100">
+          <img src="https://via.placeholder.com/600x400?text=Imagen+3" alt="imagen de ejemplo 3" class="img-fluid rounded mb-3" />
+          <h3 class="h5">Lorem, ipsum dolor sit.</h3>
+          <p class="mb-0">Est iusto nihil vitae magnam incidunt ducimus cupiditate veniam nobis. Minus qui commodi officia quas molestiae suscipit nesciunt pariatur.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-3">
+        <div class="p-3 bg-success text-white rounded-3 border border-2 h-100">
+          <img src="https://via.placeholder.com/600x400?text=Imagen+4" alt="imagen de ejemplo 4" class="img-fluid rounded mb-3" />
+          <h3 class="h5">Lorem, ipsum dolor sit.</h3>
+          <p class="mb-0">Quod id ea sequi neque obcaecati perspiciatis. Repudiandae recusandae alias velit sint dolore sapiente corrupti placeat praesentium amet vero.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scripts de Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
